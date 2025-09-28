@@ -1,3 +1,7 @@
+This react app was created as a prototype to be futher developed for the SIH 2025 Hackathon.
+
+AcadVault - A centralized digital student profile application.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
